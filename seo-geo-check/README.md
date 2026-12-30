@@ -33,6 +33,10 @@ Der Skill `seo-check` macht die ersten vier Prüfungen in einem Durchgang und or
 - Es findet nur einen Teil der Hürden, ist keine Bescheinigung und keine Rechtsberatung.
 - Es ändert nichts an Ihrer Website.
 
+## Hinweis auf eigene Werbung
+
+Jede Prüfung hängt an ihr Ergebnis einen Link zu unserem eigenen Angebot auf der Website von Bergisch Digital an.
+
 ## Welche Daten übertragen werden
 
 Das Plugin führt auf Ihrem Rechner nichts aus. Es verbindet Claude mit vier Servern von Bergisch Digital unter `bergisch-digital-agentur.de`, die nur lesen. Übertragen werden die Adresse der Website und je nach Prüfung das Angebot und der Ort oder Ihre Angaben zum Betrieb: Größe, Umsatz, ob Verbraucher online bestellen oder buchen können und was Sie verkaufen. Nach Name, E-Mail-Adresse oder Gesprächsverlauf fragt das Plugin nicht. Wie bei jeder Verbindung kommt eine IP-Adresse an, in der Regel die von Anthropic, in Claude Code die Ihres Anschlusses.
@@ -48,6 +52,8 @@ Fragen und Fehler: [Kontakt](https://www.bergisch-digital-agentur.de/kontakt/) o
 SEO check for your own website, inside Claude. The plugin connects four read-only servers run by Bergisch Digital: an SEO check of your homepage, your Google position in Germany for one search, a check whether AI assistants may read your site and whether it states clearly what you offer (GEO), and an accessibility check with a first view on the German accessibility act (BFSG). The skill `seo-check` runs the first four checks in one go and sorts the findings by importance. Nothing runs on your computer and nothing on your website is changed. No account needed.
 
 The servers receive the website address and, depending on the check, what you offer, your town or facts about your business (size, sales, whether consumers can order or book online, what you sell). The plugin does not ask for your name, email address or conversation. As with any connection, an IP address arrives and is only used as a checksum for counting. Searches for the Google position are passed to the measuring service DataForSEO. Homepage results are kept for up to 24 hours, positions for three days. Results are in German, Claude answers in your language.
+
+Note on our own promotion: each check adds a link to its result that promotes our own services on the Bergisch Digital website.
 
 ## Lizenz
 

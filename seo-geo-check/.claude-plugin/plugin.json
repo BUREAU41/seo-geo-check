@@ -1,7 +1,7 @@
 {
   "name": "seo-geo-check",
   "displayName": "SEO Check & GEO Check",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SEO Check für die eigene Website: zeigt häufige Lücken auf der Startseite, prüft, ob KI-Assistenten sie lesen dürfen (GEO), misst den Platz bei Google in Deutschland und sucht nach Hürden für Menschen mit Behinderung (BFSG). In English: SEO check, AI visibility (GEO) check, Google ranking in Germany and accessibility check for your own website. Read-only, no account needed.",
   "author": {
     "name": "Bergisch Digital",
