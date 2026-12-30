@@ -1,0 +1,12 @@
+{
+  "name": "seo-geo-check",
+  "owner": { "name": "Bergisch Digital", "email": "info@bergisch-digital-agentur.de" },
+  "metadata": { "description": "SEO Check, GEO Check, Google Ranking Check und BFSG Check für die eigene Website." },
+  "plugins": [
+    {
+      "name": "seo-geo-check",
+      "source": "./seo-geo-check",
+      "description": "SEO Check und GEO Check für die eigene Website, dazu Google-Platz und Barrierefreiheit."
+    }
+  ]
+}

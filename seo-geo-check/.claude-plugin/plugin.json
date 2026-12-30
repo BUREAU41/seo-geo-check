@@ -1,0 +1,27 @@
+{
+  "name": "seo-geo-check",
+  "displayName": "SEO Check & GEO Check",
+  "version": "1.0.0",
+  "description": "SEO Check für die eigene Website: zeigt häufige Lücken auf der Startseite, prüft, ob KI-Assistenten sie lesen dürfen (GEO), misst den Platz bei Google in Deutschland und sucht nach Hürden für Menschen mit Behinderung (BFSG). In English: SEO check, AI visibility (GEO) check, Google ranking in Germany and accessibility check for your own website. Read-only, no account needed.",
+  "author": {
+    "name": "Bergisch Digital",
+    "email": "info@bergisch-digital-agentur.de",
+    "url": "https://www.bergisch-digital-agentur.de"
+  },
+  "homepage": "https://www.bergisch-digital-agentur.de/docs/mcp/#vier-pruefungen",
+  "documentationUrl": "https://www.bergisch-digital-agentur.de/docs/mcp/#vier-pruefungen",
+  "supportUrl": "https://www.bergisch-digital-agentur.de/kontakt/",
+  "privacyPolicyUrl": "https://www.bergisch-digital-agentur.de/datenschutz/",
+  "termsOfServiceUrl": "https://www.bergisch-digital-agentur.de/agb/",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "keywords": [
+    "seo check",
+    "geo check",
+    "ki sichtbarkeit",
+    "ai visibility",
+    "google ranking check",
+    "barrierefreie website",
+    "bfsg"
+  ]
+}

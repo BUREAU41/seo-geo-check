@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seo": { "type": "http", "url": "https://seo-check.bergisch-digital-agentur.de/mcp" },
+    "google-ranking": { "type": "http", "url": "https://ranking-check.bergisch-digital-agentur.de/mcp" },
+    "ki-sichtbarkeit": { "type": "http", "url": "https://ki-sichtbarkeit.bergisch-digital-agentur.de/mcp" },
+    "bfsg": { "type": "http", "url": "https://bfsg-check.bergisch-digital-agentur.de/mcp" }
+  }
+}
