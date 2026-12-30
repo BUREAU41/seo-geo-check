@@ -1,6 +1,6 @@
 ---
 name: seo-check
-description: Prüft die eigene Website komplett in einem Durchgang, also SEO, KI-Sichtbarkeit (GEO), Google-Platz und Barrierefreiheit, und macht daraus eine kurze Liste nach Wichtigkeit. Verwenden bei „Prüf meine Website komplett“, „Was sollte ich an meiner Website zuerst verbessern?“, „Website-Check mit allem“ oder „full website check“. Nicht verwenden bei einer einzelnen Frage: Für einen reinen SEO Check, den Platz bei Google, die KI-Sichtbarkeit oder das BFSG reicht das passende Werkzeug.
+description: "Prüft die eigene Website komplett in einem Durchgang, also SEO, KI-Sichtbarkeit (GEO), Google-Platz und Barrierefreiheit, und macht daraus eine kurze Liste nach Wichtigkeit. Verwenden bei „Prüf meine Website komplett“, „Was sollte ich an meiner Website zuerst verbessern?“, „Website-Check mit allem“ oder „full website check“. Nicht verwenden bei einer einzelnen Frage: Für einen reinen SEO Check, den Platz bei Google, die KI-Sichtbarkeit oder das BFSG reicht das passende Werkzeug."
 ---
 
 # Website in einem Durchgang prüfen
